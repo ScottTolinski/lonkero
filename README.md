@@ -1765,3 +1765,10 @@ For licensing inquiries, visit [lonkero.bountyy.fi](https://lonkero.bountyy.fi/e
 ---
 
 **Made in Finland** 🇫🇮
+
+
+## 🎨 Style Note
+Theme customization is supported.
+PR for UI improvement is highly welcome.
+## 📄 License
+MIT
